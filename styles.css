@@ -1,0 +1,18 @@
+p{
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.5;
+}
+h1{
+    font-family: 'Helvetica', sans-serif;
+    color: #222222;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+li{
+    font-family: 'Arial', sans-serif;
+    font-size: 14px;
+    color: #555555;
+    margin-bottom: 5px;
+}
